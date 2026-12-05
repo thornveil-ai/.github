@@ -22,11 +22,13 @@ While active commercial and federal capabilities remain private and are demonstr
 
 ---
 
-### Corporate & Briefings
+### Corporate & Federal Procurement
 
 | | |
 | :--- | :--- |
 | **Website** | [thornveil.ai](https://thornveil.ai) |
 | **Briefings** | [thornveil.ai/contact](https://thornveil.ai/contact) · `jesse@thornveil.ai` |
 | **Legal Entity** | Thornveil LLC · Tampa, FL |
-| **Federal Registration** | SAM.gov Active · CAGE `1T0K4` · NAICS `541511` · `541512` · `334511` |
+| **SAM.gov Status** | Active (All Awards) |
+| **UEI / CAGE** | `NCBZNKMJBP59` · `1T0K4` |
+| **NAICS** | `541512` (Primary) · `541511` · `513210` · `541330` · `334511` |
