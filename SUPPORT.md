@@ -28,9 +28,8 @@ Thornveil offers paid support, deployment services, and custom-agent engineering
 
 - Production deployment assistance
 - Custom agent development through Agent Factory
-- Air-gapped or classified-environment integration
+- Air-gapped on-premises deployment integration
 - Long-term support contracts and SLAs
-- Federal contracting (SBIR, OTAs, IDIQs)
 
 Reach out to **jesse@thornveil.ai** with a brief description of your environment and what you need.
 
@@ -50,4 +49,4 @@ Community support is provided as time allows. Paid support contracts include def
 
 ---
 
-*Thornveil LLC · Tampa, FL · NAICS 541511, 541512*
+*Thornveil LLC · Tampa, FL*

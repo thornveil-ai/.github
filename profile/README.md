@@ -2,7 +2,7 @@
 
 **Intelligence built for environments that cannot leak.**
 
-Thornveil LLC is an independent applied AI research and engineering firm headquartered in Tampa, Florida. We build sovereign, high-assurance autonomous systems for commercial enterprises and federal programs where provenance, verification, and operational control are non-negotiable.
+Thornveil LLC is an independent applied AI research and engineering firm headquartered in Tampa, Florida. We build sovereign, high-assurance autonomous systems for commercial and industrial teams where provenance, verification, and operational control are non-negotiable.
 
 ---
 
@@ -16,19 +16,16 @@ Thornveil LLC is an independent applied AI research and engineering firm headqua
 
 ### Open-Source Work
 
-While active commercial and federal capabilities remain private and are demonstrated live under mutual NDA, we publish foundational safety and verification primitives openly:
+While active commercial software products remain private and are demonstrated live under mutual NDA, we publish foundational safety and verification primitives openly:
 
 - **[`signet`](https://github.com/thornveil-ai/signet)** — Capability-based safety gates for autonomous systems.
 
 ---
 
-### Corporate & Federal Procurement
+### Corporate Contact
 
 | | |
 | :--- | :--- |
 | **Website** | [thornveil.ai](https://thornveil.ai) |
 | **Briefings** | [thornveil.ai/contact](https://thornveil.ai/contact) · `jesse@thornveil.ai` |
 | **Legal Entity** | Thornveil LLC · Tampa, FL |
-| **SAM.gov Status** | Active (All Awards) |
-| **UEI / CAGE** | `NCBZNKMJBP59` · `1T0K4` |
-| **NAICS** | `541512` (Primary) · `541511` · `513210` · `541330` · `334511` |
